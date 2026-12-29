@@ -1,0 +1,12 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+**/.env
+**/.venv/
+**/venv/
+air/Include/
+air/Lib/
+air/Scripts/
+air/pyvenv.cfg
+**/__pycache__/
+*.py[cod]
+| Set-Content .gitignore

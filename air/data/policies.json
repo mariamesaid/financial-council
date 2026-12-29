@@ -1,0 +1,81 @@
+[
+    {
+        "id": "POL-DOA-01",
+        "topic": "Delegation of Authority (DOA) and Procurement Approval",
+        "keywords": [
+            "purchasing",
+            "procurement",
+            "approval limits",
+            "department manager",
+            "purchase authorization",
+            "financial authority",
+            "spending limits"
+        ],
+        "rule": "Purchases up to $25,000 require Department Manager approval. $25,001 to $100,000 require higher-level approval according to the organization's Delegation of Authority matrix."
+    },
+    {
+        "id": "POL-ROI-02",
+        "topic": "Return on Investment (ROI) and Capital Expenditure",
+        "keywords": [
+            "ROI",
+            "NPV",
+            "net present value",
+            "CapEx",
+            "capital expenditure",
+            "software investments",
+            "discount rate",
+            "investment evaluation"
+        ],
+        "rule": "All discretionary CapEx and software investments must target positive NPV using a 10% discount rate."
+    },
+    {
+        "id": "REG-SEC-04",
+        "topic": "SEC Cybersecurity Disclosure and Third-Party Vendor Risk",
+        "keywords": [
+            "SEC Item 106",
+            "cybersecurity",
+            "cloud vendors",
+            "SaaS",
+            "vendor risk",
+            "financial data",
+            "data security",
+            "third-party risk",
+            "cybersecurity disclosure"
+        ],
+        "rule": "Under SEC Item 106 and corporate vendor policy, any cloud/SaaS vendor handling financial data must undergo appropriate cybersecurity risk assessment and vendor security due diligence."
+    },
+    {
+        "id": "REG-BASEL-05",
+        "topic": "Basel Regulatory Compliance and Operational Resilience",
+        "keywords": [
+            "Basel III",
+            "Basel IV",
+            "operational risk",
+            "vendor resilience",
+            "third-party risk",
+            "business continuity",
+            "operational resilience",
+            "risk management",
+            "vendor monitoring"
+        ],
+        "rule": "Basel III/IV requires operational risk controls around vendor resilience, monitoring, business continuity, and third-party service dependencies."
+    },
+    {
+        "id": "REG-CSRD-03",
+        "topic": "Corporate Sustainability Reporting and Climate Disclosure",
+        "keywords": [
+            "CSRD",
+            "ESRS",
+            "IFRS S2",
+            "sustainability reporting",
+            "Scope 1",
+            "Scope 2",
+            "Scope 3",
+            "GHG emissions",
+            "greenhouse gases",
+            "climate disclosure",
+            "carbon footprint"
+        ],
+        "rule": "Under EU CSRD/ESRS and IFRS S2, sustainability disclosures require Scope 1-3 greenhouse gas (GHG) emissions reporting, subject to applicable reporting requirements."
+    }
+]

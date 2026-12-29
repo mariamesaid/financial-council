@@ -1,0 +1,1 @@
+""" core domain model and deterministic business rules"""

@@ -1,0 +1,29 @@
+[
+    {
+        "title": "CSRD & IFRS S2 COMPLIANCE AUTOMATION PLATFORM",
+        "department": "Finance & Sustainability",
+        "vendor": "GreenLedger AI",
+        "amount": 120000,
+        "expected_annual_benefit": 85000,
+        "project_years": 3,
+        "description": "Procure a 3-year enterprise SaaS platform from GreenLedger AI to automate the collection, validation, tracking, and reporting of Scope 1, Scope 2, and Scope 3 greenhouse gas (GHG) emissions. The platform will support Finance and Sustainability teams in preparing sustainability disclosures under the EU Corporate Sustainability Reporting Directive (CSRD), European Sustainability Reporting Standards (ESRS), and IFRS S2. It will integrate sustainability data from internal business units and external suppliers, generate audit-ready reports, improve emissions data accuracy, and reduce manual reporting efforts. The investment is expected to deliver annual operational and efficiency benefits of $85,000. Since the total procurement value is $120,000, the purchase requires approval under the applicable higher-level Delegation of Authority (DOA) threshold. Additionally, because the solution is a cloud-based SaaS platform handling potentially sensitive corporate and financial information, the vendor must undergo cybersecurity assessment, data privacy review, third-party risk evaluation, and contractual security due diligence before onboarding."
+    },
+    {
+        "title": "Team BI & Variance Dashboards Add-on",
+        "department": "FB&A",
+        "vendor": "MetaBase Pro",
+        "amount": 18000,
+        "expected_annual_benefit": 3000,
+        "project_years": 2,
+        "description": "Procure a 2-year subscription to the MetaBase Pro Business Intelligence (BI) add-on to upgrade existing Financial Planning and Analysis (FP&A) reporting dashboards. The solution will automate monthly budget-versus-actual variance reporting, consolidate financial data from internal reporting systems, and provide interactive dashboards for monitoring departmental spending, financial performance, and budget deviations. The implementation aims to reduce manual spreadsheet preparation, improve reporting efficiency, and provide management with more timely financial insights. The expected annual operational benefit is $3,000, primarily through reduced reporting effort and improved workflow efficiency. The total procurement cost of $18,000 falls within the Department Manager approval threshold under the Delegation of Authority policy. As a discretionary software investment, the project must also be evaluated against the organization's positive Net Present Value (NPV) requirement using a 10% discount rate before approval."
+    },
+    {
+        "title": "Unverified AI Trading Signal Vendor",
+        "department": "Treasury",
+        "vendor": "AlphaBot Signals",
+        "amount": 65000,
+        "expected_annual_benefit": 4000,
+        "project_years": 2,
+        "description": "Procure a 2-year subscription to an external cloud-based API from AlphaBot Signals that provides AI-generated foreign exchange (FX) trading signals and automated hedging recommendations to support the Treasury department's currency risk management activities. The proposed solution is intended to improve FX exposure monitoring, identify potential hedging opportunities, and support treasury decision-making. The expected annual financial benefit is estimated at $4,000 through improved hedging efficiency and reduced manual analysis. However, the vendor has not yet completed the required verification and due diligence process. Before procurement, the organization must assess the vendor's financial stability, cybersecurity controls, API security, data handling practices, operational resilience, business continuity arrangements, and compliance with internal third-party risk policies. Since the procurement amount is $65,000, approval from the appropriate higher-level authority under the DOA policy is required. The investment must also demonstrate positive NPV at a 10% discount rate. Given the relatively low expected annual benefit compared with the upfront investment, the financial viability of the project requires further evaluation. No production access or integration with treasury systems should be permitted until vendor verification, security assessment, financial approval, and risk acceptance are completed."
+    }
+]

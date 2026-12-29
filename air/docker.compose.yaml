@@ -1,0 +1,6 @@
+servives:
+fincouncil:
+build: .
+container_name: fincouncil-app
+env_file:
+- .env

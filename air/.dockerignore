@@ -1,0 +1,9 @@
+.git
+.venv
+.venv/
+air/
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+*.pdf
