@@ -54,16 +54,16 @@ Defined in `core/rules.py`:
 
 Human sign-off is required when the amount exceeds the CFO threshold, the risk level is `HIGH`, or the decision is `REJECT` or `ESCALATE`.
 
-Tech stack
-Tool	Role in the project
-LangGraph and langgraph-supervisor	Runs the Chair and the three specialist agents as a supervised graph
-LangChain	Agent creation (create_agent) and tool definitions
-Groq with gpt-oss-120b	LLM inference for all agents
-Pydantic and pydantic-settings	Typed inputs, structured decision memo and configuration
-LangSmith	Tracing and debugging of every council run
-DuckDuckGo search (ddgs)	Web search for the market researcher
-Docker	Packaging, so the app runs the same on any machine
-Python 3.11+	Language and runtime
+| Tech stack |
+| Tool	Role in the project |
+| LangGraph and langgraph-supervisor |	Runs the Chair and the three specialist agents as a supervised graph |
+| LangChain	Agent creation (create_agent)|  and tool definitions |
+| Groq with gpt-oss-120b |	LLM inference for all agents |
+| Pydantic and pydantic-settings |	Typed inputs, structured decision memo and configuration |
+| LangSmith	|Tracing and debugging of every council run|
+| DuckDuckGo search (ddgs) |Web search for the market researcher |
+| Docker |Packaging, so the app runs the same on any machine |
+|Python 3.11+ | Language and runtime |
 
 ## Project structure
 
